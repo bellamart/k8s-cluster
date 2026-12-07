@@ -13,7 +13,7 @@ metadata:
   name: gpxviewer-db-cluster
   namespace: gpxviewer
 spec:
-  instances: 2
+  instances: 1
   bootstrap:
     initdb:
       database: gpxviewer
